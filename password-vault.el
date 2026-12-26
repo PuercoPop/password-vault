@@ -107,8 +107,7 @@
   (unless interprogram-cut-function
     (error "Interprogram clipboard must be enabled."))
 
-  (unless password-vault-passwords
-    (password-vault-update-passwords))
+    (password-vault-update-passwords)
 
   (let ((password-vault-buffer (get-buffer-create "*password-vault*")))
     (switch-to-buffer password-vault-buffer)
